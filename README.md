@@ -1,71 +1,163 @@
 <div align="center">
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <h1>Hi, I'm Vince Clave 👋</h1>
-  <p>Front-End Developer | React Enthusiast | Aspiring Full-Stack Developer</p>
-
-  <div id="badges">
+  
+  # Vince Clave Igot
+  
+  **Front-End Developer | React Specialist | Building for the Web**
+  
+  <div>
     <a href="https://www.linkedin.com/in/vince-clave-igot-0338b8232">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="https://www.facebook.com/vince.clave.94">
-      <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
+    <a href="https://mrbeans-dev.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
     </a>
-    <a href="https://twitter.com/Vinceclave3">
-      <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
+    <a href="https://twitter.com/BEANS00001">
+      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
     </a>
-    <a href="https://github.com/Vinceclave">
-      <img src="https://komarev.com/ghpvc/?username=Vinceclave&style=flat-square&color=blue" alt="Profile Views"/>
+    <a href="mailto:datanaganvince351@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </div>
+  
+  <br/>
+  
+  <img src="https://komarev.com/ghpvc/?username=Vinceclave&style=flat-square&color=0077B5" alt="Profile Views"/>
 </div>
 
 ---
 
 ## 👨‍💻 About Me
-- 🔹 **Front-End Developer** with ~2 years experience in **React**  
-- 🔹 Based in the **Philippines 🇵🇭**, passionate about building **interactive and user-friendly web apps**  
-- 🔹 **Learning backend technologies** to grow into a **full-stack developer**  
-- 🔹 Open to **internships or collaborative projects** to sharpen skills  
 
-### ⚡ Fun Facts
-- 🏃 I enjoy **running and staying active**  
-- 🔍 I love **exploring new technologies and continuously learning**  
+I'm a **Front-End Developer** from the Philippines with nearly 2 years of hands-on experience building modern web applications with **React**. I'm passionate about creating intuitive user interfaces and am currently expanding my skills into backend development to become a full-stack developer.
+
+```javascript
+const vince = {
+  location: "Philippines 🇵🇭",
+  currentFocus: "Frontend Development with React & Next.js",
+  learning: ["Node.js", "Express", "Backend Architecture"],
+  interests: ["Web Performance", "UI/UX Design", "Clean Code"],
+  hobbies: ["Running", "Exploring New Tech", "Continuous Learning"],
+  lookingFor: "Collaborative projects and opportunities to grow"
+};
+```
+
+### 🎯 Current Goals
+- Mastering advanced React patterns and performance optimization
+- Building full-stack applications with MERN stack
+- Contributing to open-source projects
+- Expanding my portfolio with real-world projects
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
+
+### Frontend
 <p>
-  <!-- Frontend -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg" title="CSS3" alt="CSS" width="50" height="50"/>&nbsp;
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
+</p>
 
-  <!-- Backend (learning) -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="Express.js" alt="Express.js" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="PHP" alt="PHP" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="50" height="50"/>&nbsp;
+### Backend & Database
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
-  <!-- Databases & Version Control -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="50" height="50"/>
+### Tools & Technologies
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 </p>
 
 ---
 
-## 📊 GitHub Stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Vinceclave&layout=compact&theme=vision-friendly-dark)](https://github.com/Vinceclave/github-readme-stats)
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vinceclave&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinceclave&layout=compact&theme=tokyonight&langs_count=8"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vinceclave&theme=tokyonight" alt="GitHub Streak"/>
+</div>
 
 ---
 
-## 📫 Contact Me
-<p>
+## 🚀 Featured Projects
+
+### 🎮 [Rock Paper Scissors Game](https://github.com/Vinceclave/RockPaperScissor-FEM-)
+Interactive game built with JavaScript featuring score tracking and responsive design. Part of Frontend Mentor challenges.
+
+### 💰 [Tip Calculator](https://github.com/Vinceclave/FEM-Tip-Calculator)
+Practical tip calculation app with custom tip percentages and bill splitting functionality.
+
+### 🧮 [Calculator App](https://github.com/Vinceclave/FEM_Calculator)
+Fully functional calculator with clean UI and smooth animations.
+
+### 💡 [Advice Generator](https://github.com/Vinceclave/advice-generator)
+Random advice generator using external API integration.
+
+> 📌 Check out more projects on my [portfolio website](https://mrbeans-dev.vercel.app/)
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vinceclave&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
+</div>
+
+---
+
+## 💼 What I'm Looking For
+
+I'm actively seeking opportunities to collaborate on interesting projects and contribute to meaningful work. Whether it's:
+- Open-source contributions
+- Freelance projects
+- Full-time frontend positions
+- Learning collaborations
+
+Feel free to reach out if you'd like to work together!
+
+---
+
+## 📫 Let's Connect
+
+I'm always open to discussing web development, new opportunities, or just having a tech chat!
+
+<div align="center">
   <a href="mailto:datanaganvince351@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/vince-clave-igot-0338b8232">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-</p>
+  <a href="https://mrbeans-dev.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+  
+  <br/><br/>
+  
+  **💡 "First, solve the problem. Then, write the code."** - John Johnson
+  
+  <br/>
+  
+  ⭐️ From [Vinceclave](https://github.com/Vinceclave)
+</div>
